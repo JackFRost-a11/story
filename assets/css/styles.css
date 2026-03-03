@@ -1,5 +1,25 @@
 /* styles.css */
+body { 
+  background-color: #111213; 
+} 
 
-* {
-	font-family: Arial;
+.backgroundImage { 
+background-image: url(../img/Group\ 2.png); 
+width: 857px; 
+height: 635px; 
+margin: 64px auto; 
+} 
+
+.backgroundImage:hover { 
+  background-image: url(../img/Group\ 1.png); 
+  cursor: crosshair; 
+} 
+
+* h2 {
+	color: rgba(91, 159, 227, 0.571);
+  font-size: 40px;
+  text-align: center;
+  font-family: "Trade Winds", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
