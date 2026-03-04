@@ -1,25 +1,41 @@
 /* styles.css */
-body { 
-  background-color: #111213; 
-} 
+body {
+            background-color: black;
+            color: purple;
+            font-family: 'Trade Winds', cursive;
+            text-align: center;
+            padding: 60px 20px;
+        }
 
-.backgroundImage { 
-background-image: url(../img/Group\ 2.png); 
-width: 857px; 
-height: 635px; 
-margin: 64px auto; 
-} 
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
 
-.backgroundImage:hover { 
-  background-image: url(../img/Group\ 1.png); 
-  cursor: crosshair; 
-} 
+        p {
+            font-size: 1.4rem;
+            line-height: 2.5;
+        }
 
-* h2 {
-	color: rgba(91, 159, 227, 0.571);
-  font-size: 40px;
-  text-align: center;
-  font-family: "Trade Winds", system-ui;
-  font-weight: 400;
-  font-style: normal;
+        .hw {
+            position: relative;
+            display: inline-block;
+            color: mediumpurple;
+            text-decoration: underline dotted;
+            cursor: pointer;
+        }
+        .hw img {
+    visibility: hidden !important;
+    position: absolute;
+    bottom: 130%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 180px;
+    border-radius: 10px;
+    border: 2px solid purple;
+    z-index: 10;
+}
+
+.hw:hover img {
+    visibility: visible !important;
 }
